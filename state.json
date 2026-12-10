@@ -1,0 +1,30 @@
+{
+  "BNBUSDT": {
+    "last_bar_utc": "2026-12-10T12:00:00+00:00",
+    "position": null
+  },
+  "BTCUSDT": {
+    "last_bar_utc": "2026-12-10T12:00:00+00:00",
+    "position": null
+  },
+  "ETHUSDT": {
+    "last_bar_utc": "2026-12-10T12:00:00+00:00",
+    "position": null
+  },
+  "JPN225": {
+    "last_bar_utc": "2026-12-10T12:00:00+00:00",
+    "position": null
+  },
+  "SOLUSDT": {
+    "last_bar_utc": "2026-12-10T12:00:00+00:00",
+    "position": null
+  },
+  "US100": {
+    "last_bar_utc": "2026-12-10T12:00:00+00:00",
+    "position": null
+  },
+  "XAUUSD": {
+    "last_bar_utc": "2026-12-10T12:00:00+00:00",
+    "position": null
+  }
+}
