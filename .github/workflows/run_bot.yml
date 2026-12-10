@@ -28,7 +28,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           ACCOUNT_BALANCE: ${{ secrets.ACCOUNT_BALANCE || '5000' }}
-          RISK_PCT: ${{ secrets.RISK_PCT || '0.35' }}
+          RISK_PCT: ${{ secrets.RISK_PCT || '0.50' }}
           DAILY_PROFIT_CAP_USD: ${{ secrets.DAILY_PROFIT_CAP_USD || '90' }}
         run: python main.py
 
