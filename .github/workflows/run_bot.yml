@@ -4,6 +4,16 @@ on:
   schedule:
     - cron: "2 */4 * * *"
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "Calisma modu"
+        required: false
+        default: "scan"
+        type: choice
+        options:
+          - scan
+          - test
+          - status
 
 permissions:
   contents: write
@@ -30,7 +40,14 @@ jobs:
           ACCOUNT_BALANCE: ${{ secrets.ACCOUNT_BALANCE || '5000' }}
           RISK_PCT: ${{ secrets.RISK_PCT || '0.50' }}
           DAILY_PROFIT_CAP_USD: ${{ secrets.DAILY_PROFIT_CAP_USD || '90' }}
-        run: python main.py
+        run: |
+          if [ "${{ inputs.mode }}" = "test" ]; then
+            python main.py --test
+          elif [ "${{ inputs.mode }}" = "status" ]; then
+            python main.py --status
+          else
+            python main.py
+          fi
 
       - name: Commit & Push state.json if changed
         run: |
