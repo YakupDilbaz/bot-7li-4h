@@ -1,30 +1,38 @@
 {
   "BNBUSDT": {
-    "last_bar_utc": "2026-12-10T12:00:00+00:00",
+    "last_bar_utc": "2026-12-11T00:00:00+00:00",
     "position": null
   },
   "BTCUSDT": {
-    "last_bar_utc": "2026-12-10T12:00:00+00:00",
+    "last_bar_utc": "2026-12-11T00:00:00+00:00",
     "position": null
   },
   "ETHUSDT": {
-    "last_bar_utc": "2026-12-10T12:00:00+00:00",
+    "last_bar_utc": "2026-12-11T00:00:00+00:00",
     "position": null
   },
   "JPN225": {
-    "last_bar_utc": "2026-12-10T12:00:00+00:00",
+    "last_bar_utc": "2026-12-11T00:00:00+00:00",
     "position": null
   },
   "SOLUSDT": {
-    "last_bar_utc": "2026-12-10T12:00:00+00:00",
+    "last_bar_utc": "2026-12-11T00:00:00+00:00",
     "position": null
   },
   "US100": {
-    "last_bar_utc": "2026-12-10T12:00:00+00:00",
+    "last_bar_utc": "2026-12-11T00:00:00+00:00",
     "position": null
   },
   "XAUUSD": {
-    "last_bar_utc": "2026-12-10T12:00:00+00:00",
-    "position": null
+    "last_bar_utc": "2026-12-11T00:00:00+00:00",
+    "position": {
+      "dir": "SHORT",
+      "entry": 3698.945,
+      "hh": 3755.705,
+      "init_risk": 176.25267130512938,
+      "ll": 3642.215,
+      "opened_bar_utc": "2026-12-10T16:00:00+00:00",
+      "sl": 3813.491091584525
+    }
   }
 }
